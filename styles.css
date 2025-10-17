@@ -1,0 +1,191 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #f4d04e;
+  font-family: "Figtree", sans-serif;
+}
+
+.container {
+  width: auto;
+  height: 960px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.wrapper {
+  padding: 24px;
+  width: 384px;
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  justify-content: center;
+  background-color: #ffffff;
+  border-radius: 20px;
+  box-shadow: 8px 8px #000000;
+}
+
+
+img {
+  width: 336px;
+  height: 200px;
+  border-radius: 10px;
+  margin-bottom: 24px;
+}
+
+.words-wrapper {
+  width: 336px;
+  height: 194px;
+}
+
+.learning-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 82px;
+  height: 29px;
+  background-color: #f4d04e;
+  border-radius: 4px;
+}
+
+.learning {
+  font-weight: bolder;
+  font-size: 14px;
+  line-height: 150%;
+  letter-spacing: 0px;
+  margin: 0;
+  color: #111;
+}
+
+.published {
+  width: 143px;
+  height: 21px;
+  font-size: 14px;
+  font-weight: medium;
+  line-height: 150%;
+  color: #111;
+  letter-spacing: 0px;
+  margin: 12px 0;
+}
+
+h1 {
+  width: 336px;
+  height: 36px;
+  margin: 0;
+  font-size: 24px;
+  font-weight: bolder;
+  line-height: 150%;
+  color: #111;
+}
+
+h1:hover {
+  color: #f4d04e;
+}
+
+h1:focus {
+  color: #f4d04e;
+}
+
+.para {
+  width: 100%;
+  margin: 12px 0 0 0;
+  color: #6b6b6b;
+  font-size: 16px;
+  font-weight: medium;
+  line-height: 150%;
+  letter-spacing: 0%;
+}
+
+.profile-wrapper {
+  width: 129px;
+  height: 32px;
+  display: flex;
+  margin-top: 24px;
+}
+
+.profile-pic {
+  width: 32px;
+  height: 32px;
+  margin-right: 12px;
+}
+
+.name {
+  font-size: 14px;
+  line-height: 150%;
+  letter-spacing: 0%;
+  font-weight: bolder;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.name:hover {
+  color: #f4d04e;
+}
+
+.name:focus {
+  color: #f4d04e;
+}
+
+@media (max-width: 375px) {
+  .container {
+    max-width: 375px;
+    width: auto;
+    height: 812px;
+  }
+
+  .wrapper {
+    max-width: 327px;
+    width: auto;
+  }
+
+  .img-wrapper {
+    width: 279px;
+    height: 200px;
+    border-radius: 10px;
+  }
+
+  img {
+    width: 100%;
+    height: 100%;
+    border-radius: 10px;
+    
+  }
+
+  .words-wrapper {
+  width: 279px;
+  height: 173px;
+}
+
+.learning-wrapper {
+    width: 73px;
+    height: 26px;
+}
+
+.learning {
+    font-size: 12px;
+}
+
+.published-wrapper {
+    width: 73px;
+    height: 26px;
+}
+
+.published {
+    font-size: 12px;
+}
+
+h1 {
+    font-size: 20px;
+}
+
+.para {
+    width: 100%;
+    height: 63px;
+    font-size: 14px;
+}
+}
